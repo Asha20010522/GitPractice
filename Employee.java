@@ -3,6 +3,6 @@ package newprac;
 public class Employee {
 
 	public static void main (String [] args){
-		System.out.println("Employeeeeeeee");
+		System.out.println("hello pk");
 	}
 }
